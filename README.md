@@ -48,6 +48,8 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 | [**Marketing Campaign ROI**](https://github.com/vishalsharma01298-Data-Analyst/Marketing-Campaign-ROI-PowerBI) | Campaign ROI, cost vs. revenue, channel performance, and customer acquisition cost (CAC) | Power BI |
 | [**Sales Data Analysis**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas) | End-to-end data cleaning, EDA, and KPI reporting on sales data | Python · Pandas · NumPy · Matplotlib |
 
+| [**E-commerce RFM Customer Segmentation**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas/tree/main/rfm-customer-segmentation) | Champions, Loyal, At-Risk and Lost customer segments with revenue insights for retention campaigns | Python · Pandas · SQL |
+
 ---
 
 ## 💼 Experience
