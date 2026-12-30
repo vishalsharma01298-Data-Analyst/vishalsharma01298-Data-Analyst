@@ -52,6 +52,8 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 
 | [**Sales Forecast — Next 3 Months**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas/tree/main/sales-forecast) | Compared 4 forecasting methods with backtesting; seasonal method won with 3.45% MAPE | Python · Pandas |
 
+| [**Inventory & Stock Aging Dashboard**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Dashboard-PowerBI/tree/main/inventory-aging-dashboard) | Slow-moving stock, aging buckets and warehouse stock value with DAX measures and Power Query steps | Power BI · DAX · Power Query |
+
 ---
 
 ## 💼 Experience
