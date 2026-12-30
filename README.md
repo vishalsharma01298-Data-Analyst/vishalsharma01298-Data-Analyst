@@ -50,6 +50,8 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 
 | [**E-commerce RFM Customer Segmentation**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas/tree/main/rfm-customer-segmentation) | Champions, Loyal, At-Risk and Lost customer segments with revenue insights for retention campaigns | Python · Pandas · SQL |
 
+| [**Sales Forecast — Next 3 Months**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas/tree/main/sales-forecast) | Compared 4 forecasting methods with backtesting; seasonal method won with 3.45% MAPE | Python · Pandas |
+
 ---
 
 ## 💼 Experience
