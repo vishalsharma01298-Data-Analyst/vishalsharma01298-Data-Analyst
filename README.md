@@ -1,58 +1,79 @@
-# Hi there, I'm Vishal Sharma 👋
+<div align="center">
 
-**Assistant Manager - Sales & Marketing | Data Analyst**  
-📍 Faridabad, Haryana, India  
+# Hi, I'm Vishal Sharma 👋
 
-Data Analyst with **6+ years of experience** across Logistics, Transport, Automobile, and Ayurveda industries. I specialize in MIS Reporting, Data Analytics, Business Intelligence, and Dashboard Development—translating business and operational data into actionable insights using **SQL, Power BI, Advanced Excel, Google Sheets, and SAP-based reporting**. Currently upskilling in **Data Engineering** (Python, Apache Spark / PySpark).
+### Assistant Manager – Sales & Marketing | Data Analyst
 
----
+📍 Faridabad, Haryana, India
 
-### 🛠️ Technical Skills
-* **SQL:** Joins, Window Functions, CTEs, Subqueries, Stored Procedures, Views, Indexing, Data Modeling
-* **Power BI:** Data Modeling, Power Query, DAX, Time Intelligence, KPI Dashboards, Drill-through, Role-based Security
-* **Advanced Excel & Google Sheets:** PivotTables, VLOOKUP/HLOOKUP, INDEX+MATCH, IF, QUERY, IMPORTRANGE, Conditional Formatting, Dashboards, Apps Script
-* **Data Engineering (Learning):** Python (Pandas, NumPy, Matplotlib, Seaborn), Apache Spark, PySpark
-* **MIS & Analytics:** MIS Reporting, Sales Analysis, KPI Tracking, Variance Analysis, Customer Schedule, Dispatch & Supply Chain Reporting
-* **Tools:** SAP, MS Office, Looker Studio, Automation Scripts
+*Turning business and operational data into decisions people can act on.*
 
----
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 
-### 💼 Experience Highlights
-* **Imperial Auto Industries Limited** — *Assistant Manager - Sales & Marketing | Data Analyst* (Jun 2026 – Present)  
-  * Collaborating with Plant Heads and cross-functional teams to track daily/weekly On-Time vs. Delay (OTD) reports.
-  * Building interactive Power BI dashboards integrating SAP and operational data for dispatch, schedule adherence, and sales trends.
-  * Automating recurring MIS reports, variance trackers, and customer schedule vs. dispatch monitoring using Excel (Power Query, PivotTables, Macros) and SAP.
-* **Jiva Ayurveda** — *Data Analyst* (Jun 2023 – Jun 2026)  
-  * Connected Power BI directly with SQL databases to build live executive dashboards tracking revenue, KPIs, and marketing ROI across 75+ clinics.
-  * Automated daily sales reporting and extracted/transformed datasets using SQL (CTEs, Joins, Window Functions).
-* **Admach Auto Industries India Pvt. Ltd.** — *Sr. MIS Executive - Marketing Department* (Apr 2022 – May 2023)  
-  * Built Google Sheets dashboards (FMS, PMS, QMS) automated with Apps Script, along with aging reports, stock movement trackers, and variance reports.
-* **Adroit Logistics** — *MIS Executive* (Mar 2020 – Mar 2022)  
-  * Managed logistics MIS reports, operational dashboards, fleet movement, transit timelines, and freight reconciliation in Excel.
+</div>
 
 ---
 
-### 📂 Featured Projects
-1. **[Customer & Sales Performance Analysis (SQL)](https://github.com/vishalsharma01298-Data-Analyst/Customer-Analysis-SQL-Excel)** — End-to-end SQL queries (CTEs, Window Functions, Joins) to track repeat customers, MoM growth, OTD %, and churn risk.
-2. **Sales Dashboard (Power BI)** — *Coming soon*
-3. **Marketing Campaign ROI (Power BI)** — *Coming soon*
+## 👨‍💻 About Me
+
+Data Analyst with **6+ years of experience** across **Logistics, Transport, Automobile, and Ayurveda** industries. I specialise in **MIS Reporting, Data Analytics, Business Intelligence, and Dashboard Development** — translating business and operational data into actionable insights using **SQL, Power BI, Advanced Excel, Google Sheets, and SAP-based reporting**.
+
+🌱 Currently upskilling in **Data Engineering** — Python, Apache Spark / PySpark.
 
 ---
 
-### 📫 Connect with Me
-* **Email:** Vishalsharma01298@gmail.com
-* **LinkedIn:** [linkedin.com/in/vishal-sharma-553979191](https://www.linkedin.com/in/vishal-sharma-553979191)
-<!--
-**vishalsharma01298-Data-Analyst/vishalsharma01298-Data-Analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Technical Skills
 
-Here are some ideas to get you started:
+| Area | Skills |
+|---|---|
+| **SQL** | Joins · Window Functions · CTEs · Subqueries · Stored Procedures · Views · Indexing · Data Modeling |
+| **Power BI** | Data Modeling · Power Query · DAX · Time Intelligence · KPI Dashboards · Drill-through · Role-based Security |
+| **Excel & Google Sheets** | PivotTables · INDEX+MATCH · QUERY · IMPORTRANGE · Conditional Formatting · Dashboards · Apps Script |
+| **Python (Learning)** | Pandas · NumPy · Matplotlib · Seaborn · Apache Spark · PySpark |
+| **MIS & Analytics** | MIS Reporting · Sales Analysis · KPI Tracking · Variance Analysis · Dispatch & Supply Chain Reporting |
+| **Tools** | SAP · MS Office · Looker Studio · Automation Scripts |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📂 Featured Projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| [**Customer & Sales Performance Analysis**](https://github.com/vishalsharma01298-Data-Analyst/Customer-Analysis-SQL-Excel) | Tracks repeat customers, MoM growth, OTD %, and churn risk with CTEs, window functions, and joins | SQL · Excel |
+| [**Sales Dashboard**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Dashboard-PowerBI) | Monthly revenue, targets vs. achievements, YoY/MoM growth, and top products across regions | Power BI |
+| [**Marketing Campaign ROI**](https://github.com/vishalsharma01298-Data-Analyst/Marketing-Campaign-ROI-PowerBI) | Campaign ROI, cost vs. revenue, channel performance, and customer acquisition cost (CAC) | Power BI |
+| [**Sales Data Analysis**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas) | End-to-end data cleaning, EDA, and KPI reporting on sales data | Python · Pandas · NumPy · Matplotlib |
+
+---
+
+## 💼 Experience
+
+**Imperial Auto Industries Limited** — *Assistant Manager, Sales & Marketing | Data Analyst* · Jun 2026 – Present
+- Daily/weekly On-Time vs. Delay (OTD) reporting with Plant Heads and cross-functional teams
+- Interactive Power BI dashboards integrating SAP and operational data for dispatch, schedule adherence, and sales trends
+- Automated MIS reports, variance trackers, and customer schedule vs. dispatch monitoring
+
+**Jiva Ayurveda** — *Data Analyst* · Jun 2023 – Jun 2026
+- Live executive Power BI dashboards connected directly to SQL databases — revenue, KPIs, and marketing ROI across 75+ clinics
+- Automated daily sales reporting; SQL extraction and transformation with CTEs, joins, and window functions
+
+**Admach Auto Industries India Pvt. Ltd.** — *Sr. MIS Executive, Marketing* · Apr 2022 – May 2023
+- Google Sheets dashboards (FMS, PMS, QMS) automated with Apps Script; aging, stock movement, and variance reports
+
+**Adroit Logistics** — *MIS Executive* · Mar 2020 – Mar 2022
+- Logistics MIS reports, operational dashboards, fleet movement, transit timelines, and freight reconciliation
+
+---
+
+## 📫 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-sharma-553979191)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Vishalsharma01298@gmail.com)
+
+</div>
