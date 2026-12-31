@@ -8,6 +8,8 @@
 
 *Turning business and operational data into decisions people can act on.*
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=4DA3FF&center=true&vCenter=true&width=650&lines=SQL+%7C+Power+BI+%7C+Python+%7C+Advanced+Excel;Building+dashboards+that+drive+decisions;MIS+Reporting+%7C+OTD+%7C+Sales+Analytics;Currently+learning+Data+Engineering" alt="Typing SVG" />
+
 [![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/vishalsharma01298-Data-Analyst/Customer-Analysis-SQL-Excel)
 [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/vishalsharma01298-Data-Analyst/Sales-Dashboard-PowerBI)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas)
@@ -47,11 +49,8 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 | [**Sales Dashboard**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Dashboard-PowerBI) | Monthly revenue, targets vs. achievements, YoY/MoM growth, and top products across regions | Power BI |
 | [**Marketing Campaign ROI**](https://github.com/vishalsharma01298-Data-Analyst/Marketing-Campaign-ROI-PowerBI) | Campaign ROI, cost vs. revenue, channel performance, and customer acquisition cost (CAC) | Power BI |
 | [**Sales Data Analysis**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas) | End-to-end data cleaning, EDA, and KPI reporting on sales data | Python · Pandas · NumPy · Matplotlib |
-
 | [**E-commerce RFM Customer Segmentation**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas/tree/main/rfm-customer-segmentation) | Champions, Loyal, At-Risk and Lost customer segments with revenue insights for retention campaigns | Python · Pandas · SQL |
-
 | [**Sales Forecast — Next 3 Months**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Data-Analysis-Python-Pandas/tree/main/sales-forecast) | Compared 4 forecasting methods with backtesting; seasonal method won with 3.45% MAPE | Python · Pandas |
-
 | [**Inventory & Stock Aging Dashboard**](https://github.com/vishalsharma01298-Data-Analyst/Sales-Dashboard-PowerBI/tree/main/inventory-aging-dashboard) | Slow-moving stock, aging buckets and warehouse stock value with DAX measures and Power Query steps | Power BI · DAX · Power Query |
 
 ---
@@ -72,6 +71,21 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 
 **Adroit Logistics** — *MIS Executive* · Mar 2020 – Mar 2022
 - Logistics MIS reports, operational dashboards, fleet movement, transit timelines, and freight reconciliation
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=vishalsharma01298-Data-Analyst&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalsharma01298-Data-Analyst&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishalsharma01298-Data-Analyst&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="95%" />
+
+<img src="https://komarev.com/ghpvc/?username=vishalsharma01298-Data-Analyst&label=Profile%20views&color=4da3ff&style=flat" alt="Profile views" />
+
+</div>
 
 ---
 
