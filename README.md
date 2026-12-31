@@ -12,6 +12,10 @@
 
 📍 Faridabad, Haryana, India
 
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Analyst%20Roles-3ddc97?style=for-the-badge)
+![Experience](https://img.shields.io/badge/Experience-6%2B%20Years-4da3ff?style=for-the-badge)
+![Industries](https://img.shields.io/badge/Industries-4-ffd166?style=for-the-badge)
+
 *Turning business and operational data into decisions people can act on.*
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=4DA3FF&center=true&vCenter=true&width=650&lines=SQL+%7C+Power+BI+%7C+Python+%7C+Advanced+Excel;Building+dashboards+that+drive+decisions;MIS+Reporting+%7C+OTD+%7C+Sales+Analytics;Currently+learning+Data+Engineering" alt="Typing SVG" />
@@ -39,6 +43,8 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=py,mysql,postgres,excel,git,github,vscode&theme=dark" alt="Skill icons" />
+
+<img src="skill-bars.svg" alt="Skill levels" width="92%" />
 
 </div>
 
@@ -83,6 +89,19 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 
 **Adroit Logistics** — *MIS Executive* · Mar 2020 – Mar 2022
 - Logistics MIS reports, operational dashboards, fleet movement, transit timelines, and freight reconciliation
+
+---
+
+## 🚀 Currently Working On
+
+- 📊 OTD and dispatch performance reporting for Sales & Marketing
+- 🐍 Python for data analysis — Pandas, automation, forecasting
+- ⚡ Data Engineering basics — Apache Spark / PySpark
+- 📂 Building small, finished portfolio projects with real findings
+
+💬 **Ask me about:** SQL window functions, Power BI DAX, MIS automation, OTD reporting, Excel dashboards
+
+⚡ **Fun fact:** I turn messy operational data into one-page dashboards people actually read.
 
 ---
 
