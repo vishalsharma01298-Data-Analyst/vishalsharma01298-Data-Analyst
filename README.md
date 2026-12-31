@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="banner.svg" alt="Vishal Sharma — Data Analyst" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Hi, I'm Vishal Sharma 👋
 
 ### Assistant Manager – Sales & Marketing | Data Analyst
@@ -29,6 +35,12 @@ Data Analyst with **6+ years of experience** across **Logistics, Transport, Auto
 ---
 
 ## 🛠️ Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,mysql,postgres,excel,git,github,vscode&theme=dark" alt="Skill icons" />
+
+</div>
 
 | Area | Skills |
 |---|---|

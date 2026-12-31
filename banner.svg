@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f1b2d"/><stop offset="0.55" stop-color="#123a5c"/><stop offset="1" stop-color="#0b3b4f"/>
+</linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#4da3ff"/><stop offset="0.5" stop-color="#3ddc97"/><stop offset="1" stop-color="#ffd166"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="300" fill="url(#bg)"/>
+<g opacity="0.18" stroke="#4da3ff" stroke-width="1">
+<path d="M0 240 L150 200 L300 220 L450 150 L600 175 L750 110 L900 135 L1050 70 L1200 95" fill="none" stroke-width="3"/>
+</g>
+<g fill="#3ddc97"><circle cx="450" cy="150" r="6"/><circle cx="750" cy="110" r="6"/><circle cx="1050" cy="70" r="6"/></g>
+<text x="600" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="58" font-weight="bold" fill="#ffffff">Vishal Sharma</text>
+<text x="600" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="26" fill="#cfe3f5">Data Analyst · SQL · Power BI · Python · Advanced Excel · SAP</text>
+<rect x="400" y="196" width="400" height="5" rx="2.5" fill="url(#line)"/>
+<text x="600" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-style="italic" fill="#9fb3c8">Turning data into decisions people can act on</text>
+</svg>
